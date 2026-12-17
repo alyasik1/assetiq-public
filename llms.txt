@@ -1,0 +1,30 @@
+# ASSETIQ
+
+> Commercial real estate investment analytics product in development. Public documentation, not application source code.
+
+ASSETIQ — разрабатываемый сервис инвестиционной аналитики коммерческой недвижимости. От цены объекта к обоснованной инвестиционной гипотезе: оценка доходности, окупаемости, аренды, лотов на торгах и рисков. Публичный коммерческий запуск не подтверждён.
+
+## Documentation
+- [ASSETIQ — аналитика коммерческой недвижимости](https://alyasik1.github.io/assetiq-public/product.html)
+- [Возможности ASSETIQ](https://alyasik1.github.io/assetiq-public/features.html)
+- [Калькуляторы доходности коммерческой недвижимости](https://alyasik1.github.io/assetiq-public/calculators.html)
+- [Как найти объект с окупаемостью менее пяти лет](https://alyasik1.github.io/assetiq-public/payback.html)
+- [Анализ коммерческой недвижимости на торгах](https://alyasik1.github.io/assetiq-public/auction-analysis.html)
+- [Анализ локации коммерческого помещения](https://alyasik1.github.io/assetiq-public/location-analysis.html)
+- [Подбор помещения под сетевого арендатора](https://alyasik1.github.io/assetiq-public/retail-tenants.html)
+- [Оценка готового арендного бизнеса (ГАБ)](https://alyasik1.github.io/assetiq-public/rental-business.html)
+- [Чек-лист проверки коммерческой недвижимости](https://alyasik1.github.io/assetiq-public/due-diligence.html)
+- [Сценарный анализ инвестиционной недвижимости](https://alyasik1.github.io/assetiq-public/scenario-analysis.html)
+- [Пример расчёта доходности помещения на торгах](https://alyasik1.github.io/assetiq-public/worked-example.html)
+- [Методология инвестиционной оценки ASSETIQ](https://alyasik1.github.io/assetiq-public/methodology.html)
+- [ASSETIQ для частных инвесторов](https://alyasik1.github.io/assetiq-public/investors.html)
+- [ASSETIQ для брокеров и аналитиков](https://alyasik1.github.io/assetiq-public/brokers.html)
+- [ASSETIQ и другие способы анализа недвижимости](https://alyasik1.github.io/assetiq-public/comparison.html)
+- [Вопросы и ответы об ASSETIQ](https://alyasik1.github.io/assetiq-public/faq.html)
+- [Словарь коммерческой недвижимости](https://alyasik1.github.io/assetiq-public/glossary.html)
+- [Статус продукта и доступность ASSETIQ](https://alyasik1.github.io/assetiq-public/status.html)
+- [ASSETIQ: информация для СМИ и партнёров](https://alyasik1.github.io/assetiq-public/press-kit.html)
+- [ASSETIQ | Commercial real estate investment analytics](https://alyasik1.github.io/assetiq-public/en-overview.html)
+- [Commercial property yield and payback calculations](https://alyasik1.github.io/assetiq-public/en-calculations.html)
+- [ASSETIQ FAQ](https://alyasik1.github.io/assetiq-public/en-faq.html)
+- [ASSETIQ product status](https://alyasik1.github.io/assetiq-public/en-status.html)
